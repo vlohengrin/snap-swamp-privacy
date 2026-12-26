@@ -15,22 +15,50 @@
 <p><strong>앱:</strong> Snap Swamp<br>
 <strong>패키지:</strong> com.vlohengrin.snapswamp<br>
 <strong>개발자:</strong> Lohen Entertainment<br>
-<strong>시행일:</strong> 2026년 12월 26일</p>
+<strong>시행일:</strong> 2026년 12월 27일</p>
 <nav><a href="#ko">한국어</a><a href="#en">English</a><a href="#ja">日本語</a></nav>
 
 <section id="ko">
 <h2>한국어</h2>
-<p>Snap Swamp는 회원가입이나 로그인이 없는 혼자 하는 게임입니다. 개발자는 이름·이메일·연락처·사진·위치 등 개인정보를 직접 수집·저장·공유하지 않으며, 이 앱은 개발자 서버와 통신하지 않습니다. 앱 내 결제는 없습니다.</p>
-<h3>광고 (Google AdMob)</h3>
-<p>Android 앱은 Google AdMob 광고로 첫 화면 아래 배너 광고와, 이용자가 직접 눌렀을 때만 나오는 보상형 광고(조개 2배 등 보상)를 표시하며, 전면 광고는 없습니다. 광고 요청 전에 Google 동의 화면(UMP)에서 동의 여부를 확인하고, 설정 화면의 '개인정보 설정' 버튼으로 동의를 다시 설정할 수 있습니다(동의가 필요한 지역). 광고를 보여 주고 성과를 측정하고 부정 이용을 막기 위해 Google이 기기의 광고 ID 등 기기 식별자, IP 주소(대략적인 위치 추정에 쓰일 수 있음), 앱 사용 상호작용, 진단 정보 등을 수집·처리할 수 있으며, 이는 Google의 정책에 따라 처리됩니다.</p>
+<p>이 방침은 1.1.0 버전부터 적용됩니다. 1.0.0 버전은 아래의 온라인 자료를 보내지 않습니다.</p>
+<h3>운영자가 수집하는 정보</h3>
+<p>함께 즐길 수 있도록 개발자가 운영하는 게임 서버(Nakama)를 사용합니다. 접속은 암호화(wss/https)되며 Cloudflare 를 거칩니다.</p>
 <ul>
-<li><a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></li>
-<li><a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google 서비스를 사용하는 사이트 또는 앱에서 Google이 정보를 사용하는 방식</a></li>
+<li>익명 계정: 앱이 만든 무작위 기기 ID 와 서버 계정 번호입니다. 이름, 이메일 주소, 전화번호는 받지 않습니다. 계정은 '함께 하기'를 처음 누를 때 만들어지며, 그 뒤로는 앱을 켤 때 접속합니다. 혼자 하기만 하면 계정이 만들어지지 않고 앱은 서버에 접속하지 않습니다.</li>
+<li>별명(앱이 자동으로 만든 별명 또는 직접 정한 별명)과 착용한 꾸미기: 접속할 때 서버로 보내며, 같은 광장이나 판의 다른 이용자에게 보입니다. 별명은 설정에서 바꿀 수 있습니다.</li>
+<li>함께 한 판에서의 입력과 결과, 다음에 참가할 수 있는 시각, 도전 받기 설정.</li>
+<li>신고(신고 대상, 이유, 시각)와 차단 목록. 연결이 끊긴 동안 한 신고와 차단은 기기에 보관했다가 다음에 접속할 때 보냅니다.</li>
+<li>IP 주소: 접속에 사용됩니다. 계정 남용을 막고 상대를 맞추기 위해, IP 주소를 변환한 값(해시)만 메모리에 최대 2일 동안 둡니다.</li>
+<li>이용자의 IP 주소는 전달 헤더로 게임 서버에 전해집니다. 서버 접속 로그에는 IP 주소 원문을 남기지 않습니다.</li>
+<li>목적: 함께 하는 기능의 제공과 부정 이용 방지입니다. 이 정보를 판매하거나 광고에 사용하지 않습니다.</li>
+<li>혼자 하기의 진행 상황(조개, 보유한 꾸미기, 기록)은 기기 안에만 저장됩니다.</li>
 </ul>
-<p>광고 ID 재설정이나 맞춤 광고 해제는 Android 기기 설정(설정 &gt; Google &gt; 광고, 또는 설정 &gt; 개인정보 보호 &gt; 광고)에서 할 수 있습니다.</p>
-<p>별명·꾸미기·조개·게임 기록 등 게임 진행 상황과 설정은 사용하는 기기 안에만 저장되며, 앱을 삭제하면 함께 지워집니다. 개발자 서버로 전송하지 않습니다.</p>
-<h3>다른 사용자와의 통신</h3>
-<p>이 버전은 혼자 즐기는 게임이며 다른 사용자와 통신하는 기능이 없습니다.</p>
+<h3>처리 위탁과 전송</h3>
+<ul>
+<li>온라인 접속은 Cloudflare Tunnel 을 통해 Cloudflare 가 중계합니다. Cloudflare 는 중계하면서 자체 정책에 따라 IP 주소를 처리합니다.</li>
+<li>게임 서버는 개발자가 직접 운영하며, 이용자가 사는 나라 밖에 있을 수 있습니다.</li>
+<li>이용자의 정보를 판매하지 않습니다.</li>
+</ul>
+<h3>광고 SDK(Google AdMob)가 수집하는 정보</h3>
+<ul>
+<li>IP 주소(대략적인 위치 추정에 쓰일 수 있음), 광고 ID 등 기기 식별자, 앱 안 상호작용(앱 실행, 탭, 동영상 시청), 진단 정보(비정상 종료와 성능).</li>
+<li>목적: 광고, 분석, 사기 방지. 이 정보는 Google 과 공유됩니다. Google 의 정책: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+<li>Google 개인정보처리방침: <a href="https://policies.google.com/privacy?hl=ko">https://policies.google.com/privacy?hl=ko</a></li>
+<li>동의가 필요한 지역에서는 동의 창(UMP)을 보여 주며, 동의 절차 전에는 광고를 요청하지 않습니다.</li>
+</ul>
+<h3>보관과 삭제</h3>
+<ul>
+<li>앱 설정에서 '내 온라인 데이터 지우기'를 누르면 서버의 계정, 별명, 차단 목록, 판 관련 자료와 본인에 대한 신고가 삭제됩니다. 그 뒤로는 '함께 하기'를 다시 누를 때까지 앱이 서버에 접속하지 않습니다. 본인이 보낸 신고는 보낸 사람 표시를 지웁니다.</li>
+<li>서버 백업은 14일 동안 보관한 뒤 삭제합니다. 삭제한 자료는 그때까지 백업에 남을 수 있습니다.</li>
+<li>직접 삭제하지 않으면 계정 자료는 서비스를 운영하는 동안 보관합니다.</li>
+<li>앱을 삭제하면 기기 안의 자료도 함께 삭제됩니다. 다만 기기의 Android 백업 기능이 켜져 있으면 사본이 이용자의 Google 계정 백업에 남아 다시 설치할 때 복원될 수 있습니다. 서버의 자료를 삭제하려면 앱을 삭제하기 전에 위 단추를 사용하세요. 이미 앱을 삭제했다면 아래 연락처로 요청해 주세요.</li>
+</ul>
+<h3>이용자의 선택(광고)</h3>
+<ul>
+<li>광고는 로비 아래의 배너 광고와, 직접 보기를 선택할 때만 재생되는 보상형 광고입니다. 전면 광고는 없으며, 판 화면에는 광고가 없습니다.</li>
+<li>설정의 '개인정보 설정'에서 동의 선택을 다시 바꿀 수 있습니다(해당 지역).</li>
+<li>광고 ID 는 Android 설정에서 재설정하거나 삭제할 수 있습니다.</li>
+</ul>
 <h3>아동</h3>
 <p>이 앱은 13세 미만 아동을 대상으로 하지 않으며, 개발자는 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
 <h3>변경</h3>
@@ -41,17 +69,45 @@
 
 <section id="en">
 <h2>English</h2>
-<p>Snap Swamp is a single-player game with no account or login. We do not collect, store or share personal information such as your name, email address, contacts, photos or location ourselves, and the app does not communicate with the developer's servers. The app has no in-app purchases.</p>
-<h3>Advertising (Google AdMob)</h3>
-<p>The Android app shows a banner ad at the bottom of the main screen and rewarded ads that play only when you choose to watch them (for rewards such as double shells) provided by Google AdMob. There are no interstitial ads. Before requesting ads, the app checks your consent through Google's consent form (UMP), and you can change it later with the "Privacy options" button in Settings (in regions where consent is required). To show and measure ads and to prevent fraud, Google may collect and process information such as device identifiers including your advertising ID, IP address (which may be used to estimate approximate location), app interactions and diagnostics, under its own policies:</p>
+<p>This policy applies to version 1.1.0 and later. Version 1.0.0 does not send the online data described below.</p>
+<h3>What the operator collects</h3>
+<p>To let you play together, we use a game server operated by the developer (Nakama). Connections are encrypted (wss/https) and pass through Cloudflare.</p>
 <ul>
-<li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-<li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
+<li>Anonymous account: a random device ID created by the app and a server account number. We do not receive your name, email address or phone number. The account is created when you first tap "Play Together"; after that, the app connects when you start it. If you only play alone, no account is created and the app does not connect to the server.</li>
+<li>Nickname (one generated automatically by the app, or one you choose) and equipped cosmetics: these are sent to the server when you connect and are shown to other players in the same plaza or match. You can change your nickname in Settings.</li>
+<li>Your inputs and results in matches played together, the next time you can join, and your setting for accepting challenges.</li>
+<li>Reports (who was reported, the reason and the time) and your block list. Reports and blocks you make while disconnected are kept on your device and sent the next time you connect.</li>
+<li>IP address: it is used for the connection. To prevent account abuse and to match players, we keep only an altered (hashed) value of the IP address, in memory, for up to 2 days.</li>
+<li>Your IP address is passed to the game server in a forwarding header. We do not keep your raw IP address in server access logs.</li>
+<li>Purpose: to provide the play-together features and to prevent abuse. We do not sell this information or use it for advertising.</li>
+<li>Your single-player progress (shells, cosmetics you own and records) is saved only on your device.</li>
 </ul>
-<p>You can reset your advertising ID or opt out of personalized ads in your Android device settings (Settings &gt; Google &gt; Ads, or Settings &gt; Privacy &gt; Ads).</p>
-<p>Your game progress (nickname, cosmetics, shells, game records, etc.) and settings are saved only on your device and are deleted when you uninstall the app. They are not sent to the developer's servers.</p>
-<h3>Communication with other users</h3>
-<p>This version is a single-player game and has no feature that communicates with other users.</p>
+<h3>Service providers and transfers</h3>
+<ul>
+<li>Online connections are relayed by Cloudflare through Cloudflare Tunnel. Cloudflare processes IP addresses under its own policy while relaying them.</li>
+<li>The game server is operated by the developer and may be located outside the country where you live.</li>
+<li>We do not sell your information.</li>
+</ul>
+<h3>What the advertising SDK (Google AdMob) collects</h3>
+<ul>
+<li>IP address (which may be used to estimate approximate location), device identifiers such as the advertising ID, app interactions (app launches, taps, video views) and diagnostic information (crashes and performance).</li>
+<li>Purpose: advertising, analytics and fraud prevention. This information is shared with Google. Google's policy: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+<li>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li>In regions where consent is required, we show a consent form (UMP), and we do not request ads before the consent process.</li>
+</ul>
+<h3>Retention and deletion</h3>
+<ul>
+<li>Tapping "Delete my online data" in the app's Settings deletes your account on the server, your nickname, your block list, your match data and reports made about you. After that, the app does not connect to the server until you tap "Play Together" again. For reports you sent, the sender mark is removed.</li>
+<li>Server backups are kept for 14 days and then deleted. Deleted data may remain in backups until then.</li>
+<li>Unless you delete it, account data is kept for as long as we operate the service.</li>
+<li>When you uninstall the app, the data on your device is deleted with it. However, if Android backup is turned on for your device, a copy may remain in the backup of your Google account and may be restored when you reinstall the app. To delete data on the server, use the button above before uninstalling. If you have already uninstalled the app, send your request to the contact address below.</li>
+</ul>
+<h3>Your choices (advertising)</h3>
+<ul>
+<li>Ads are a banner at the bottom of the lobby and rewarded ads that play only when you choose to watch them. There are no interstitial ads, and there are no ads on the match screen.</li>
+<li>You can change your consent again with "Privacy options" in Settings (in regions where this applies).</li>
+<li>You can reset or delete your advertising ID in your Android settings.</li>
+</ul>
 <h3>Children</h3>
 <p>This app is not directed to children under 13, and we do not knowingly collect personal information from children.</p>
 <h3>Changes</h3>
@@ -62,17 +118,45 @@
 
 <section id="ja">
 <h2>日本語</h2>
-<p>Snap Swamp はアカウント登録やログインが不要な、ひとりで遊ぶゲームです。当方がお名前、メールアドレス、連絡先、写真、位置情報などの個人情報を収集、保存、共有することはなく、本アプリは開発者のサーバーと通信しません。アプリ内課金はありません。</p>
-<h3>広告（Google AdMob）</h3>
-<p>Android アプリは Google AdMob の最初の画面下のバナー広告と、ご自身で選んだときだけ再生されるリワード広告（貝がら2倍などの報酬）を表示し、インタースティシャル広告はありません。広告のリクエスト前に Google の同意フォーム（UMP）で同意を確認し、設定画面の「プライバシー設定」ボタンから同意を再設定できます（同意が必要な地域）。広告の表示、効果測定、不正防止のため、Google が広告 ID などの端末識別子、IP アドレス（おおよその位置の推定に使われる場合があります）、アプリの操作情報、診断情報などを収集・処理する場合があります。これらは Google のポリシーに基づいて取り扱われます。</p>
+<p>このポリシーはバージョン 1.1.0 以降に適用されます。バージョン 1.0.0 は、以下のオンラインのデータを送信しません。</p>
+<h3>運営者が収集する情報</h3>
+<p>みんなで遊べるようにするため、開発者が運営するゲームサーバー（Nakama）を使用します。通信は暗号化され（wss/https）、Cloudflare を経由します。</p>
 <ul>
-<li><a href="https://policies.google.com/privacy?hl=ja">Google プライバシー ポリシー</a></li>
-<li><a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a></li>
+<li>匿名アカウント: アプリが作成するランダムな端末 ID と、サーバーのアカウント番号です。お名前、メールアドレス、電話番号は受け取りません。アカウントは「みんなで遊ぶ」を初めてタップしたときに作成され、それ以降はアプリの起動時に接続します。ひとりで遊ぶだけであれば、アカウントは作成されず、アプリはサーバーに接続しません。</li>
+<li>ニックネーム（アプリが自動で付けたもの、またはご自身で決めたもの）と装着中の着せ替え: 接続時にサーバーへ送信され、同じ広場や対戦の他のプレイヤーに表示されます。ニックネームは設定で変更できます。</li>
+<li>一緒に遊んだ対戦での操作と結果、次に参加できる時刻、挑戦を受けるかどうかの設定。</li>
+<li>通報（通報した相手、理由、日時）とブロックリスト。接続が切れている間に行った通報とブロックは端末に保存し、次に接続したときに送信します。</li>
+<li>IP アドレス: 接続に使用します。アカウントの不正利用防止と対戦相手の組み合わせのために、IP アドレスを変換した値（ハッシュ値）のみを、メモリ上に最長2日間保持します。</li>
+<li>お客様の IP アドレスは、転送ヘッダーでゲームサーバーに渡されます。当方は、サーバーのアクセスログに IP アドレスそのものを残しません。</li>
+<li>目的: みんなで遊ぶ機能の提供と、不正利用の防止です。当方はこの情報を販売せず、広告にも使用しません。</li>
+<li>ひとりで遊ぶときの進行状況（貝がら、所有している着せ替え、記録）は、お使いの端末内にのみ保存されます。</li>
 </ul>
-<p>広告 ID のリセットやパーソナライズ広告のオプトアウトは、Android 端末の設定（設定 &gt; Google &gt; 広告、または 設定 &gt; プライバシー &gt; 広告）から行えます。</p>
-<p>ニックネーム、着せ替え、貝がら、ゲーム記録などの進行状況と設定はお使いの端末内にのみ保存され、アプリを削除すると一緒に消去されます。開発者のサーバーには送信されません。</p>
-<h3>他のユーザーとの通信</h3>
-<p>このバージョンはひとりで遊ぶゲームで、他のユーザーと通信する機能はありません。</p>
+<h3>業務委託先と情報の移転</h3>
+<ul>
+<li>オンライン接続は、Cloudflare Tunnel を通じて Cloudflare が中継します。Cloudflare は、中継の際に自社のポリシーに基づいて IP アドレスを処理します。</li>
+<li>ゲームサーバーは開発者が運営しており、お住まいの国の外に置かれている場合があります。</li>
+<li>当方はお客様の情報を販売しません。</li>
+</ul>
+<h3>広告 SDK（Google AdMob）が収集する情報</h3>
+<ul>
+<li>IP アドレス（おおよその位置の推定に使われる場合があります）、広告 ID などの端末識別子、アプリの操作情報（アプリの起動、タップ、動画の視聴）、診断情報（異常終了とパフォーマンス）。</li>
+<li>目的: 広告、分析、不正防止。この情報は Google と共有されます。Google のポリシー: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+<li>Google プライバシー ポリシー: <a href="https://policies.google.com/privacy?hl=ja">https://policies.google.com/privacy?hl=ja</a></li>
+<li>同意が必要な地域では同意フォーム（UMP）を表示し、同意の手続きの前に広告をリクエストすることはありません。</li>
+</ul>
+<h3>保存期間と削除</h3>
+<ul>
+<li>アプリの設定で「オンラインデータを削除」をタップすると、サーバー上のアカウント、ニックネーム、ブロックリスト、対戦データ、お客様についての通報が削除されます。その後は、「みんなで遊ぶ」をもう一度タップするまで、アプリはサーバーに接続しません。お客様が送った通報は、送信者の表示を削除します。</li>
+<li>サーバーのバックアップは14日間保存した後に削除します。削除したデータは、それまでバックアップに残る場合があります。</li>
+<li>お客様が削除しない限り、アカウントのデータはサービスを運営している間保存します。</li>
+<li>アプリをアンインストールすると、端末内のデータも一緒に削除されます。ただし、端末の Android バックアップ機能がオンの場合は、コピーがお客様の Google アカウントのバックアップに残り、再インストール時に復元されることがあります。サーバー上のデータを削除するには、アンインストールする前に上記のボタンをご利用ください。すでにアンインストールした場合は、下記の連絡先にご依頼ください。</li>
+</ul>
+<h3>お客様の選択（広告）</h3>
+<ul>
+<li>広告は、ロビー画面下のバナー広告と、ご自身で視聴を選んだときだけ再生されるリワード広告です。インタースティシャル広告はなく、対戦画面に広告は表示しません。</li>
+<li>設定の「プライバシー設定」から、同意の選択をいつでも変更できます（該当する地域）。</li>
+<li>広告 ID は、Android の設定でリセットまたは削除できます。</li>
+</ul>
 <h3>お子さまについて</h3>
 <p>本アプリは 13 歳未満のお子さまを対象としておらず、当方が意図してお子さまの個人情報を収集することはありません。</p>
 <h3>変更について</h3>
